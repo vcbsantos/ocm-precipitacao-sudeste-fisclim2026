@@ -1,0 +1,9 @@
+periodo,tendencia,estacao,anomalia_mm,anomalia_pct,padronizada,spi1
+1982-2025,com tendencia,chuvosa (out-mar),-0.1651,-0.152,-0.1509,-0.1492
+1982-2025,com tendencia,seca (abr-set),-0.1297,-0.104,-0.1097,-0.106
+1982-2025,sem tendencia,chuvosa (out-mar),-0.165,-0.2183,-0.1808,-0.1794
+1982-2025,sem tendencia,seca (abr-set),-0.0883,-0.0112,-0.0227,-0.0214
+1991-2020,com tendencia,chuvosa (out-mar),-0.1961,-0.1878,-0.1828,-0.1807
+1991-2020,com tendencia,seca (abr-set),-0.0466,-0.024,-0.0275,-0.0237
+1991-2020,sem tendencia,chuvosa (out-mar),-0.1616,-0.1625,-0.1533,-0.1561
+1991-2020,sem tendencia,seca (abr-set),-0.0665,0.0012,-0.0088,-0.0111

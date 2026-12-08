@@ -1,0 +1,22 @@
+== TSM: NOAA OISST v2.1 ==
+[oisst] nenhum dia ausente na origem
+[TSM] 16071 dias (1982-01-01 a 2025-12-31), grade 65x81
+[TSM] celulas com dado: 2516 de 5265 (2749 sem dado: mascara terra/oceano do produto)
+[TSM] falhas dentro das celulas validas: 0 valores (0.0000%); dias com alguma falha: 0
+[TSM] minimo 12.20, maximo 31.76, fora de [-2.5, 40.0]: 0
+[TSM] climatologia diaria e p90, base 1991-2020 ...
+[TSM] faixa costeira (<= 200 km da costa, -25.5 a -18.0): 442 celulas
+[OCM] deteccao ponto a ponto (pode levar alguns minutos) ...
+[OCM] 196174 eventos em 2516 celulas oceanicas; 35122 eventos nas 442 celulas da faixa costeira
+[OCM] faixa costeira, 1982-2025: 1.81 eventos/ano, 23.1 dias em OCM/ano, duracao media 10.3 dias, intensidade media 1.47 C, maxima (media dos picos) 1.79 C, maior pico 2.01 C
+[OCM] faixa costeira, 1991-2020: 2.01 eventos/ano, 24.6 dias em OCM/ano, duracao media 10.1 dias, intensidade media 1.51 C, maxima (media dos picos) 1.84 C, maior pico 2.08 C
+
+== Precipitacao: CHIRPS v2.0 ==
+[chirps] nenhum dia ausente na origem
+[PREC] 16071 dias (1982-01-01 a 2025-12-31), grade 48x64
+[PREC] celulas com dado: 2406 de 3072 (666 sem dado: mascara terra/oceano do produto)
+[PREC] falhas dentro das celulas validas: 0 valores (0.0000%); dias com alguma falha: 0
+[PREC] minimo 0.00, maximo 457.23, fora de [0.0, 1825.0]: 0
+[PREC] mascara Regiao Sudeste (IBGE): 1271 celulas
+
+[series] series_regionais_diarias.csv e series_regionais_mensais.csv salvas

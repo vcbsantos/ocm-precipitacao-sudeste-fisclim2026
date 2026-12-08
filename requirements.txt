@@ -1,0 +1,8 @@
+numpy==2.4.0
+pandas==2.3.3
+xarray==2026.9.0
+scipy==1.17.1
+matplotlib==3.10.9
+h5netcdf==1.8.3
+h5py==3.16.0
+requests==2.34.2

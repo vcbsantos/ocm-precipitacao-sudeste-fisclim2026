@@ -1,0 +1,9 @@
+periodo,tendencia,estacao,n_muita_ocm,n_pouca_ocm,mediana_chuva_muita_ocm,mediana_chuva_pouca_ocm,diferenca,p_mann_whitney
+1982-2025,com tendencia,chuvosa (out-mar),88,88,-0.3168,0.0779,-0.3947,0.0211
+1982-2025,com tendencia,seca (abr-set),88,88,-0.1797,0.1851,-0.3648,0.2091
+1982-2025,sem tendencia,chuvosa (out-mar),88,88,-0.3999,0.3138,-0.7137,0.0039
+1982-2025,sem tendencia,seca (abr-set),88,88,-0.0087,-0.0498,0.0411,0.914
+1991-2020,com tendencia,chuvosa (out-mar),60,60,-0.2001,0.2883,-0.4884,0.0666
+1991-2020,com tendencia,seca (abr-set),60,61,-0.0307,0.1544,-0.1851,0.854
+1991-2020,sem tendencia,chuvosa (out-mar),60,60,-0.3613,0.2032,-0.5645,0.0487
+1991-2020,sem tendencia,seca (abr-set),60,60,-0.0015,-0.0419,0.0404,0.5549
